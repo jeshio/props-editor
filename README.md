@@ -16,7 +16,7 @@ npm i && npm test && npm run dev
 
 ## Структура
 
-Основной файл: `src/ParamEditor.tsx` — содержит все типы и компоненты.
+Основной файл: `src/App.tsx`
 
 ## Вывод тестов
 
